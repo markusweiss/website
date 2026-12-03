@@ -1,4 +1,8 @@
 <!--
+## 03-12-26
+
+working on MVP documentation and docker
+
 ## 01-12-26
 
 adding ci testing pipeline to insurance MVP
