@@ -3,6 +3,10 @@
 
 a lot of more tests on insurance MVP
 
+## 08-12-26
+
+do triage and clarification on MVP
+
 ## 03-12-26
 
 working on MVP documentation and docker
