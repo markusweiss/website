@@ -1,7 +1,11 @@
 <!--
+## 21-12-26
+
+initial setup twitch dungeon game
+
 ## 17-12-26
 
-work on insurance MVP on hold 
+working on insurance MVP on hold 
 
 ## 15-12-26
 
