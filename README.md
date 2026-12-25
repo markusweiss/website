@@ -1,4 +1,8 @@
 <!--
+## 24-12-26
+
+working on stats and gameplay
+
 ## 21-12-26
 
 initial setup twitch dungeon game
